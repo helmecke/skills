@@ -1,9 +1,11 @@
 ---
 name: grilling-openchamber
-description: Companion to the grilling skill, asking one frontier question per OpenChamber form. Load whenever grilling runs in OpenChamber.
+description: Grilling in OpenChamber. If openchamber_render is available, load this skill for grilling requests, including explicit @grilling invocations, before asking the first question. Presents one frontier question per form.
 ---
 
 # Grilling in OpenChamber
+
+If `grilling` is not already loaded, call `skill` with ID `grilling` for the interview workflow.
 
 Grilling asks its whole frontier as text. In OpenChamber, ask **one frontier question per form** instead: the form's own note field becomes that question's free-text answer, so the user picks the recommendation or writes what the options don't cover, with no extra fields on the card.
 
