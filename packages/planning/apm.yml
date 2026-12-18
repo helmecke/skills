@@ -1,0 +1,10 @@
+name: helmecke-planning
+version: 1.0.0
+description: Intent discovery, planning, and grilling skills
+author: Jakob Helmecke
+includes: auto
+dependencies:
+  apm:
+    - git: mattpocock/skills
+      path: skills/productivity/grilling
+      ref: main

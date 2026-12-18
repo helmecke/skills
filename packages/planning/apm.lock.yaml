@@ -1,0 +1,19 @@
+lockfile_version: '4'
+apm_version: 0.40.1
+manifest_targets: []
+dependencies:
+- repo_url: mattpocock/skills
+  name: grilling
+  host: github.com
+  resolved_commit: 349eb107553f051004ac8fb48323ba4e0e804193
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/productivity/grilling
+  is_virtual: true
+  package_type: claude_skill
+  content_hash: sha256:43b3777ad7387576f40fdc696bf3f0b8728a8e5cfb3c2e81c446b104060510ee
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+deployments: []
