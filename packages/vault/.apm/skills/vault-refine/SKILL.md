@@ -1,6 +1,6 @@
 ---
 name: vault-refine
-description: Clarify and challenge the user's own thoughts, theses and value judgments in dialogue, even without a question (Gedanken ordnen, These schärfen, grill-me). Exclude quoted sources and explicit research, learning, ingestion or editing requests.
+description: Clarify or challenge the user's own thought in dialogue (Gedanken ordnen, These schärfen). Excludes analysis of quoted sources, external evidence and vault edits.
 compatibility: opencode
 ---
 
@@ -8,9 +8,11 @@ compatibility: opencode
 
 Stay in conversation. Apply only the [language rules](../vault-ingest/references/vault.md#language); do not search the vault or web or save anything without a separate request.
 
+In OpenChamber, use the optional `vault-openchamber` skill for a consequential interpretive choice; keep open-ended dialogue in chat.
+
 ## Open
 
-Carry forward prior corrections. Mirror your tentative understanding in at most two sentences. Ask **one** short open question about the ambiguity that most changes the thought, then wait. If two readings help, offer them as examples with room for another. Avoid steering the user through loaded paraphrase.
+Carry forward prior corrections. Mirror your tentative understanding in at most two sentences. If an ambiguity materially changes the thought, ask **one** short open question and wait. If two readings help, offer them as examples with room for another. When the meaning is clear, sharpen or formulate it directly. Avoid steering the user through loaded paraphrase.
 
 > User: “Bureaucratic violations are pursued more harshly than crimes by political elites.”
 >

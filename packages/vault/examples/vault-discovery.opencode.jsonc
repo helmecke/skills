@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "vault-discovery": {
+      "description": "Map evidence from explicitly scoped vault files using local reads only.",
+      "mode": "subagent",
+      "steps": 12,
+      "permissions": [
+        { "action": "*", "resource": "*", "effect": "deny" },
+        { "action": "read", "resource": "System/Auditregeln.md", "effect": "allow" },
+        { "action": "read", "resource": "Notizen/*.md", "effect": "allow" }
+      ]
+    }
+  }
+}

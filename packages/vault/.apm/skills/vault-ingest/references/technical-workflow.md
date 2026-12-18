@@ -27,7 +27,7 @@ obsidian vault=vault search query="Suchbegriff" path=Notizen limit=10 format=jso
 - Refine capped queries. Do not assume GUI relevance order unless documented. `search:context` with the same parameters and `format=json` returns `file` and `matches` with one-based `line` and possibly trimmed `text`. Use it for selection, not editing.
 - Check syntax with `obsidian help smart-lookup:search` or `obsidian help search`. Correct syntax errors; vary weak or empty queries. Neither is an outage. Use authorized local file search for discovery only if `search` or `search:context` is unavailable or actually fails. Report the missing capability or failed command and error. Install no new service.
 
-Read relevant files fully, including decisive neighbors. Use [links and Bases](links-and-bases.md) and MOCs as needed. Follow up on open relationships and duplicates. Return evidence and limits per [search responsibilities](vault.md#tools-and-evidence). Search limitations and required [validation](validation.md) are separate; search-only tasks need no change audit.
+Read relevant files fully, including decisive neighbors. Use [links and Bases](links-and-bases.md) and MOCs as needed. Follow up on open relationships and duplicates. For delegated discovery return the compact [evidence map](discovery.md). Search limitations and required [validation](validation.md) are separate; search-only tasks need no change audit.
 
 ## Structure and metadata
 

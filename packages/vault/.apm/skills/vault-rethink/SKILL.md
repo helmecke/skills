@@ -1,12 +1,14 @@
 ---
 name: vault-rethink
-description: Audit vault structure, recurring workflow problems, knowledge model, rules and navigation against actual cases (Strukturaudit, Regelwerk prüfen, Systemänderungen). Exclude ingestion, knowledge questions and individual note integration.
+description: Audit vault rules, knowledge model, workflows or navigation against cases (Strukturaudit, Regelwerk prüfen). Use for system-level changes, not individual note integration.
 compatibility: opencode
 ---
 
 # Vault Rethink
 
 Apply [vault rules](../vault-ingest/references/vault.md). Determine whether rules and tools still fit real cases. Seek the smallest evidence-backed improvement. This is a separate task, not a mandatory ingestion or integration phase.
+
+In OpenChamber, use the optional `vault-openchamber` skill for a scope or proposal decision or structured result.
 
 ## 1. Scope and authority
 
@@ -20,7 +22,7 @@ State depth and sample rationale. An overview is not a full audit. Ask before ma
 
 ## 2. Identify testable assumptions
 
-Read relevant rules, skills, templates, Base definitions, plugin settings and checkers. Record governing file and section per assumption. Separate requirements from implementation. Use [validation](../vault-ingest/references/validation.md) for technical checks of saved notes, schema, templates, types or checkers; skip it for purely textual review.
+Read relevant rules, skills, templates, Base definitions, plugin settings and checkers. Record governing file and section per assumption. Separate requirements from implementation. Use [validation](../vault-ingest/references/validation.md) for technical checks of saved notes, schema, templates, types or checkers. For a textual review, run technical checks only if required by local policy or the approved review scope.
 
 Match each test to a hypothesis. Check path-length and link-type restrictions of reachability queries. Validators cannot establish source fidelity or valid reasoning. Confirm old reports and index suggestions against current files.
 

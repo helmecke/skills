@@ -1,12 +1,14 @@
 ---
 name: vault-research
-description: Investigate external evidence, recommend original sources and save or resume vault research (Literaturrecherche, Quellenempfehlungen, Recherche fortsetzen). Exclude local-only questions, source ingestion and structural audits.
+description: Investigate external evidence, recommend original sources or resume a vault investigation (Literaturrecherche, Quellenempfehlung, Recherche fortsetzen). Excludes local lookup and ingestion.
 compatibility: opencode
 ---
 
 # Vault Research
 
-Apply [vault rules](../vault-ingest/references/vault.md) and local Research and starting-note contracts. Ask what additional evidence could answer, narrow or challenge the question.
+Apply [vault rules](../vault-ingest/references/vault.md) and local Research and starting-note contracts. Identify the additional evidence that could answer, narrow or challenge the question.
+
+In OpenChamber, use the optional `vault-openchamber` skill for a research decision or structured result.
 
 ## 1. Bound the question
 
@@ -32,7 +34,7 @@ When investigation starts, follow [edit safeguards](../vault-ingest/references/v
 
 ## 3. Search externally
 
-**Before sending anything**, check permissions. Explicit web research on a user-supplied topic covers necessary topical queries. For additional vault contents, quotations, internal filenames or vault-derived questions obtain explicit approval naming what would be sent. Keep everything else local.
+**Before sending anything**, check permissions and applicable local disclosure policy. Explicit web research on a user-supplied topic covers necessary topical queries within those limits. For additional vault contents, quotations, internal filenames or vault-derived questions obtain explicit approval naming what would be sent. Keep everything else local.
 
 Use available authorized tools or equivalents:
 

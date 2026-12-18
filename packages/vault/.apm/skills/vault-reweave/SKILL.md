@@ -1,12 +1,14 @@
 ---
 name: vault-reweave
-description: Reintegrate existing knowledge notes, find overlooked relationships, revise syntheses and improve navigation (Nachintegration, Notizen verknüpfen, Synthese überarbeiten). Exclude ingestion, knowledge questions, formatting fixes and system audits.
+description: Reintegrate existing knowledge notes, revise a synthesis or improve a note's retrieval routes (Nachintegration, Notizen verknüpfen). Excludes raw-source ingestion and system audits.
 compatibility: opencode
 ---
 
 # Vault Reweave
 
 Apply [vault rules](../vault-ingest/references/vault.md). Aim for faithful canonical content, meaningful relationships and useful routes rather than more links. This is independent of normal ingestion.
+
+In OpenChamber, use the optional `vault-openchamber` skill for a target decision or structured result.
 
 ## 1. Select targets
 
@@ -40,7 +42,7 @@ For each relationship explain “A connects to B because …”, when it holds, 
 - **Improve an MOC route:** Show added value under navigation rules; reciprocal links need independent benefit.
 - **Split, merge, remove or move evidence:** Complete the [evidence map and diff](../vault-ingest/references/integration-special-cases.md#splits-merges-and-citations). Request protected operations separately.
 
-For reviews, report specific proposals by file with dependencies and stop without writing.
+For reviews, perform any required read-only [validation](../vault-ingest/references/validation.md), report specific proposals by file with dependencies, and stop without writing.
 
 ## 5. Save and verify
 

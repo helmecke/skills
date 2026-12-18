@@ -1,12 +1,14 @@
 ---
 name: vault-ingest
-description: Ingest existing vault sources or the current chat, reprocess a source or check and complete its integration (Quellenaufnahme, Chat erschließen, Quelle nachprüfen). Exclude mere summaries, knowledge questions and isolated corrections.
+description: Integrate a stored raw Source or the current chat, or check prior ingestion (Quellenaufnahme, Chat erschließen, Quelle nachprüfen). Excludes summaries and isolated edits.
 compatibility: opencode
 ---
 
 # Vault Ingest
 
 Give each selected contribution one canonical home. Apply [vault rules](references/vault.md) and local Claim, Entity, provenance and integration contracts. For a check-only request, perform the comparisons and report proposed changes without writing.
+
+In OpenChamber, use the optional `vault-openchamber` skill for an ingestion decision or structured result.
 
 ## 1. Identify content and evidence separately
 
@@ -54,7 +56,7 @@ For each new or expanded route state the relationship and retrieval benefit, the
 
 Personally compare the complete input again with the actual canonical locations. Check omissions against relevance, unsupported additions, lost reasons, examples, qualifications, opposing views, scope and quotations. Check Entity links in sentence context and quantifiers and modality across title, description and body. Confirm reused evidence even when nothing changed.
 
-For close new matches, specializations or splits, repeat search with different terms, current state and affected paths. Finish any evidence-map diff and verify affected inbound links and prior routes still serve their purpose. Run [validation](references/validation.md) on the final changes. For an explicitly requested commit include fully processed Sources only within authorized scope, rechecking their contents against the reviewed versions.
+For close new matches, specializations or splits, repeat search with different terms, current state and affected paths. Finish any evidence-map diff and verify affected inbound links and prior routes still serve their purpose. Run [validation](references/validation.md) on the final changes. For an [authorized local commit](references/vault.md#git), include fully processed Sources, including pre-existing untracked or modified Sources, only when the scope specifically includes them. Recheck their contents against the reviewed versions before staging. Permission to include a Source does not authorize editing it.
 
 ## Report
 

@@ -1,9 +1,13 @@
-# Verify saved changes
+# Validation
 
-Resolve the target vault's configured checks, required tools and permissions before edits. Apply [edit safeguards](vault.md#edits). After the last write:
+For read-only reviews, perform the read-only checks required by applicable local policy or the request on the explicit approved review set, even if none of its files changed. Report missing required checks; keep technical results separate from fidelity and other substantive findings.
+
+## Verify saved changes
+
+Resolve the target vault's required checks, scopes, success criteria, tools and permissions before edits. Pause affected edits if a required check cannot run and no authorized equivalent satisfies the requirement. Apply [edit safeguards](vault.md#edits). After the last write:
 
 1. Reread all changed files. Inspect the complete task diff including new files against the intended changes. Verify stored YAML, required fields, types and values, location, footnotes, file targets, headings, blocks, aliases and affected incoming links against actual files and local rules. Check source fidelity, attribution boundaries, canonical placement, reasoning and navigation separately. For Research verify source metadata, access, sentence-level citations, reciprocal links and resumability.
-2. Run the configured saved-note checker on **all and only** changed knowledge notes and Research records. With none changed, skip this audit and state what was actually checked or reused. Never pass an empty or omitted list that might audit everything.
+2. Run the required local checks at their prescribed scopes. For saved-note validation, use an explicit list of all changed knowledge notes and Research records by default. Check additional files only when required by applicable local policy or explicitly requested within scope. Without applicable files, skip that check and state what was actually checked or reused. Never pass an empty or omitted list that might audit everything.
 3. If no checker is configured, perform and report the manual checks above and their limits. Do not claim plugin or cache validation. If a **required** checker, prerequisite or verification is unavailable, mark completion **BLOCKED** even after manual review. Preserve correct partial results. Correct in-scope errors and rerun affected checks after the final change.
 
 ## Example checker
