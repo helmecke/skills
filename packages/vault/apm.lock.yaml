@@ -1,0 +1,47 @@
+lockfile_version: '4'
+apm_version: 0.40.1
+manifest_targets: []
+dependencies:
+- repo_url: obsidianmd/obsidian-skills
+  name: obsidian-bases
+  host: github.com
+  resolved_commit: 43d0e1faa2c671b07264cfd5e2406d6f5745eba5
+  resolved_ref: main
+  version: unknown
+  virtual_path: plugins/obsidian/skills/obsidian-bases
+  is_virtual: true
+  package_type: claude_skill
+  content_hash: sha256:6bf18d3113c43f032e182fc0291c3aa8d7cc56ccb66f8642d29682af29f29be1
+  carried_licenses:
+  - path: LICENSE
+    source: plugins/obsidian/LICENSE
+    hash: sha256:64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567
+- repo_url: obsidianmd/obsidian-skills
+  name: obsidian-cli
+  host: github.com
+  resolved_commit: 43d0e1faa2c671b07264cfd5e2406d6f5745eba5
+  resolved_ref: main
+  version: unknown
+  virtual_path: plugins/obsidian/skills/obsidian-cli
+  is_virtual: true
+  package_type: claude_skill
+  content_hash: sha256:0c197f815fc0de4c4ff39762fe37c443c60f10f255c59712f62a713e8974fef6
+  carried_licenses:
+  - path: LICENSE
+    source: plugins/obsidian/LICENSE
+    hash: sha256:64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567
+- repo_url: obsidianmd/obsidian-skills
+  name: obsidian-markdown
+  host: github.com
+  resolved_commit: 43d0e1faa2c671b07264cfd5e2406d6f5745eba5
+  resolved_ref: main
+  version: unknown
+  virtual_path: plugins/obsidian/skills/obsidian-markdown
+  is_virtual: true
+  package_type: claude_skill
+  content_hash: sha256:5efe240f4dd8e3b84c9a0c67de298d736d99df755acd86215733ca61b243d46d
+  carried_licenses:
+  - path: LICENSE
+    source: plugins/obsidian/LICENSE
+    hash: sha256:64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567
+deployments: []

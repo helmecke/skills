@@ -1,0 +1,16 @@
+name: helmecke-vault
+version: 1.0.0
+description: Obsidian vault knowledge workflows
+author: Jakob Helmecke
+includes: auto
+dependencies:
+  apm:
+    - git: obsidianmd/obsidian-skills
+      path: plugins/obsidian/skills/obsidian-markdown
+      ref: main
+    - git: obsidianmd/obsidian-skills
+      path: plugins/obsidian/skills/obsidian-bases
+      ref: main
+    - git: obsidianmd/obsidian-skills
+      path: plugins/obsidian/skills/obsidian-cli
+      ref: main

@@ -8,6 +8,13 @@ declare external package dependencies in that package's `apm.yml`.
 | --- | --- |
 | `packages/planning` | Intent grounding, Matt Pocock's Grilling skill, and the OpenChamber companion |
 | `packages/openspec` | OpenSpec workflow skills and integrations |
+| `packages/vault` | Six Obsidian vault skills for questions, dialogue, research, ingestion, note integration, and system audits |
+
+Install `packages/vault` as a unit: the six skills share references bundled
+with `vault-ingest`. They use the target vault's own conventions and include
+a [German glossary](packages/vault/.apm/skills/vault-ingest/references/glossaries/de.md).
+APM also installs `obsidian-markdown`, `obsidian-bases`, and `obsidian-cli`
+from the [official Obsidian skills](https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills).
 
 The Planning module references Matt Pocock's skill as an APM dependency
 (`mattpocock/skills`, `skills/productivity/grilling`); its source is not
