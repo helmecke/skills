@@ -7,7 +7,7 @@ declare external package dependencies in that package's `apm.yml`.
 | Package | Contents |
 | --- | --- |
 | `packages/planning` | Intent grounding, Matt Pocock's Grilling skill, and the OpenChamber companion |
-| `packages/openspec` | OpenSpec workflow skills and integrations |
+| `packages/openspec` | OpenChamber worktree integration for OpenSpec changes |
 | [`packages/vault`](packages/vault/README.md) | Six Obsidian vault workflows and an optional OpenChamber interaction companion |
 
 Install `packages/vault` as a unit: the six workflows share references bundled
@@ -19,6 +19,16 @@ from the [official Obsidian skills](https://github.com/obsidianmd/obsidian-skill
 The Planning module references Matt Pocock's skill as an APM dependency
 (`mattpocock/skills`, `skills/productivity/grilling`); its source is not
 vendored here. APM installs that dependency together with the module.
+
+The OpenSpec module adds to the workflow skills that the OpenSpec CLI installs
+with `openspec init`; it does not include them. To run every change of a project
+in its own worktree, say so in the `context` of its `openspec/config.yaml`:
+
+```yaml
+context: |
+  In OpenChamber, each change runs in its own worktree named after the change id,
+  on `openspec/<change-id>`.
+```
 
 Consumers can depend on one package from this repository:
 

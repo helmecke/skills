@@ -1,4 +1,5 @@
 name: helmecke-openspec
 version: 1.0.0
-description: OpenSpec workflow skills and integrations
+description: OpenChamber integration for OpenSpec changes
 author: Jakob Helmecke
+includes: auto
