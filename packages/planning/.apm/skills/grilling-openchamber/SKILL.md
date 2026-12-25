@@ -74,6 +74,10 @@ Return the answers and conditions to the caller. Recompute the frontier before t
 
 ## After full grilling
 
-Once the user confirms the shared understanding, offer to save it as a plan if `openchamber_knowledge` is available. On yes, call `knowledge.save` with `kind: "plan"`, then `knowledge.show`. This works in Plan mode too.
+Once the user confirms the shared understanding, offer one place to record it.
+
+**The project uses OpenSpec** (it has `openspec/config.yaml`) and the outcome is a change to it: offer to create the OpenSpec change, in Plan mode too, and skip the plan offer. If the user already asked for the change, create it without offering. Use the project's OpenSpec skill for new proposals, and carry over the acceptance criteria, exclusions, decisions with reasons, and open points.
+
+**Otherwise,** offer to save it as a plan if `openchamber_knowledge` is available. On yes, call `knowledge.save` with `kind: "plan"`, then `knowledge.show`. This works in Plan mode too.
 
 Write the plan so it stands alone: a session or goal that implements it sees none of this interview. Give it a `#` title, a `## Steps` heading with one `- [ ]` item per coarse step, then the outcome, acceptance criteria with their proof, constraints, exclusions, decisions with reasons, and open points. Saving a plan does not start its implementation.

@@ -30,6 +30,22 @@ context: |
   on `openspec/<change-id>`.
 ```
 
+Its instructions also let Plan mode write OpenSpec changes. OpenCode blocks those
+edits by default, and APM cannot change that, so add the permission to
+`~/.config/opencode/opencode.jsonc`:
+
+```jsonc
+{
+  "agents": {
+    "plan": {
+      "permissions": [
+        { "action": "edit", "resource": "openspec/changes/*", "effect": "allow" }
+      ]
+    }
+  }
+}
+```
+
 Consumers can depend on one package from this repository:
 
 ```yaml
