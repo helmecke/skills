@@ -5,8 +5,8 @@ dependencies:
 - repo_url: mattpocock/skills
   name: grilling
   host: github.com
-  resolved_commit: 349eb107553f051004ac8fb48323ba4e0e804193
-  resolved_ref: main
+  resolved_commit: 688f28b1fffc493a91d0d92f4a41ec1a8a853194
+  resolved_ref: 688f28b1fffc493a91d0d92f4a41ec1a8a853194
   version: unknown
   virtual_path: skills/productivity/grilling
   is_virtual: true

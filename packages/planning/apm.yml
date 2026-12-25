@@ -7,4 +7,4 @@ dependencies:
   apm:
     - git: mattpocock/skills
       path: skills/productivity/grilling
-      ref: main
+      ref: 688f28b1fffc493a91d0d92f4a41ec1a8a853194
