@@ -22,7 +22,9 @@ Handle how questions reach the user. The caller owns the questions, the stopping
 | Ordinary | Several independent questions | One `openui-lang` block in the reply, then end the turn |
 | `ownWork` | Any | `needs-decision` report to the parent with the question, alternatives, consequences and blocked work, then end the turn |
 
-If the channel is unavailable or the user reports it unusable, ask the same round as chat text and accept the reply there.
+Ask each question in exactly one place. After placing cards or an `answerLater` page, use chat only for findings, assumptions and one line pointing to the open questions; their wording, options and recommendations stay on the card or page. After a wake or a partial answer, name the open questions by title and leave the existing cards in place.
+
+Only if the channel's call fails or the user reports it unusable, ask the same round as chat text and accept the reply there.
 
 Lead cards are read later without this conversation, so make `about` self-contained. Card answers are recorded in `lead.decisions` automatically. Record a page or chat answer in `lead.brief` as the user's.
 
